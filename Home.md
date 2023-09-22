@@ -4,5 +4,8 @@ Welcome to the git wiki!
 
 [![pages-build-deployment](https://github.com/gilbertalgordo/git/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/git/actions/workflows/pages/pages-build-deployment)
 
+[![Microsoft Defender For Devops](https://github.com/gilbertalgordo/git/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/git/actions/workflows/defender-for-devops.yml)
+
+
 
 
