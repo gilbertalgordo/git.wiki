@@ -8,6 +8,9 @@ Welcome to the git wiki!
 
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/git/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/git/actions/workflows/msvc.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/git/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/git/actions/workflows/github-code-scanning/codeql)
+
+
 
 
 
