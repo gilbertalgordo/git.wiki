@@ -10,6 +10,9 @@ Welcome to the git wiki!
 
 [![CodeQL](https://github.com/gilbertalgordo/git/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/git/actions/workflows/github-code-scanning/codeql)
 
+[![Build and Deploy to GKE](https://github.com/gilbertalgordo/git/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/git/actions/workflows/google.yml)
+
+
 
 
 
